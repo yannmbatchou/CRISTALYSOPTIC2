@@ -1,0 +1,6 @@
+{
+  "name": "Cristalys Optic",
+  "description": "Votre vue, notre priorité. Opticiens au Cameroun depuis 2003 : 4 agences d'opticiens à Douala & Yaoundé, examens de vue, lunettes optiques et solaires, et prise de rendez-vous WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

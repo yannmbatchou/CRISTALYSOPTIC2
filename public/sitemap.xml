@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://cristalysoptic.com/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://cristalysoptic.com/" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://cristalysoptic.com/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cristalysoptic.com/" />
+    <image:image>
+      <image:loc>https://cristalysoptic.com/assets/aistudio/ACCUEIL_CRISTALYS_f91345f5.jpeg</image:loc>
+      <image:title>Cristalys Optic — Opticien au Cameroun</image:title>
+      <image:caption>Espace accueil Cristalys Optic, maison optique et cabinet optique à Douala et Yaoundé depuis 2003.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cristalysoptic.com/assets/aistudio/VRAI_LOGO_POUR_IMPRESSION__BON_ea7bcc17.png</image:loc>
+      <image:title>Logo Cristalys Optic</image:title>
+      <image:caption>Logo officiel Cristalys Optic — Votre vue, notre priorité.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cristalysoptic.com/collections</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://cristalysoptic.com/collections" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://cristalysoptic.com/collections" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cristalysoptic.com/collections" />
+    <image:image>
+      <image:loc>https://cristalysoptic.com/assets/aistudio/Gemini_Generated_Image_6dee321f5b17eeab_22f6fbad.jpeg</image:loc>
+      <image:title>Collection Hommes — Opticien au Cameroun</image:title>
+      <image:caption>Montures optiques et solaires hommes, femmes et enfants chez Cristalys Optic à Douala et Yaoundé.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cristalysoptic.com/catalogue</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://cristalysoptic.com/catalogue" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://cristalysoptic.com/catalogue" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cristalysoptic.com/catalogue" />
+  </url>
+
+  <url>
+    <loc>https://cristalysoptic.com/services</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://cristalysoptic.com/services" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://cristalysoptic.com/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cristalysoptic.com/services" />
+    <image:image>
+      <image:loc>https://cristalysoptic.com/assets/aistudio/MACHINE_OPTIQUE_a76a7c32.jpeg</image:loc>
+      <image:title>Hautes technologies de diagnostic — Cabinet optique au Cameroun</image:title>
+      <image:caption>Examen de vue et équipements modernes chez Cristalys Optic à Douala et Yaoundé.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cristalysoptic.com/assurances</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://cristalysoptic.com/assurances" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://cristalysoptic.com/assurances" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cristalysoptic.com/assurances" />
+  </url>
+
+  <url>
+    <loc>https://cristalysoptic.com/agences</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CM" href="https://cristalysoptic.com/agences" />
+    <xhtml:link rel="alternate" hreflang="en-CM" href="https://cristalysoptic.com/agences" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cristalysoptic.com/agences" />
+    <image:image>
+      <image:loc>https://cristalysoptic.com/assets/aistudio/Gemini_Generated_Image_65eaafdb933f2611_24bb82bc.jpeg</image:loc>
+      <image:title>Cristalys Optic Agence Bonapriso — Opticien à Douala</image:title>
+      <image:caption>Façade Cristalys Optic Bonapriso, cabinet optique et maison optique à Douala.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cristalysoptic.com/assets/aistudio/Gemini_Generated_Image_22cabb92c1d9500a__2__2064727b.jpeg</image:loc>
+      <image:title>Cristalys Optic Agence Bonamoussadi — Maison optique à Douala</image:title>
+      <image:caption>Façade Cristalys Optic Carrefour Market Bonamoussadi, opticien à Douala.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cristalysoptic.com/assets/aistudio/Gemini_Generated_Image_22cabb92c1d9500a__3__ce91745d.jpeg</image:loc>
+      <image:title>Cristalys Optic Agence Bastos — Opticien à Yaoundé</image:title>
+      <image:caption>Façade Cristalys Optic Nouvelle route Bastos, maison optique et cabinet optique à Yaoundé.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cristalysoptic.com/assets/aistudio/Gemini_Generated_Image_22cabb92c1d9500a__1__c598aa1b.jpeg</image:loc>
+      <image:title>Cristalys Optic Agence Bonanjo — Cabinet optique à Douala</image:title>
+      <image:caption>Façade Cristalys Optic Bonanjo, opticien au Cameroun à Douala.</image:caption>
+    </image:image>
+  </url>
+</urlset>

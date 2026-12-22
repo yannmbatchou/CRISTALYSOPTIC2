@@ -1,0 +1,267 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-cristalys-red: #E30613;
+  --color-cristalys-red-dark: #B8040E;
+  --color-cristalys-gold: #C8A24A;
+  --color-cristalys-ink: #0D0D10;
+  --color-cristalys-slate: #44444C;
+  --color-cristalys-muted: #6C6C76;
+  --color-cristalys-surface: #F6F6F8;
+  --color-cristalys-border: #E4E4E9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FFFFFF;
+    color: #0D0D10;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Discreet, high-legibility glassmorphism (never washes out text or images) */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 12px 32px -18px rgba(13, 13, 16, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.glass-card-light {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px) saturate(125%);
+  -webkit-backdrop-filter: blur(14px) saturate(125%);
+  border: 1px solid rgba(226, 226, 234, 0.9);
+  box-shadow:
+    0 14px 36px -24px rgba(13, 13, 16, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+}
+
+.glass-card-dark {
+  background: rgba(255, 255, 255, 0.065);
+  backdrop-filter: blur(14px) saturate(125%);
+  -webkit-backdrop-filter: blur(14px) saturate(125%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.glass-footer-dark {
+  background: rgba(12, 12, 17, 0.72);
+  backdrop-filter: blur(26px) saturate(165%);
+  -webkit-backdrop-filter: blur(26px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow:
+    0 22px 54px -26px rgba(0, 0, 0, 0.75),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.ambient-soft {
+  background-image:
+    radial-gradient(620px circle at 8% 12%, rgba(227, 6, 19, 0.045), transparent 60%),
+    radial-gradient(540px circle at 92% 82%, rgba(200, 162, 74, 0.055), transparent 58%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes bf-sheen {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  42%, 100% {
+    transform: translateX(280%) skewX(-22deg);
+  }
+}
+
+.bf-sheen {
+  animation: bf-sheen 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes whatsapp-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.whatsapp-ring {
+  animation: whatsapp-ring 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@keyframes hero-fade {
+  from {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.hero-slide-active {
+  animation: hero-fade 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Discreet low-opacity Christmas micro-snowfall */
+@keyframes snowfall-soft {
+  0% {
+    transform: translate3d(0, -8vh, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: var(--flake-opacity, 0.38);
+  }
+  85% {
+    opacity: var(--flake-opacity, 0.32);
+  }
+  100% {
+    transform: translate3d(var(--drift, 20px), 106vh, 0);
+    opacity: 0;
+  }
+}
+
+.snowflake-soft {
+  position: fixed;
+  top: 0;
+  pointer-events: none;
+  animation-name: snowfall-soft;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+/* Waving Santa pop-in greeting on page/navigation clicks */
+@keyframes santa-pop {
+  0% {
+    transform: translate3d(-14px, 120%, 0) scale(0.92);
+    opacity: 0;
+  }
+  12% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+  84% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-12px, 120%, 0) scale(0.94);
+    opacity: 0;
+  }
+}
+
+@keyframes santa-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(18deg);
+  }
+  40% {
+    transform: rotate(-10deg);
+  }
+  60% {
+    transform: rotate(16deg);
+  }
+  80% {
+    transform: rotate(-8deg);
+  }
+}
+
+@keyframes bubble-pop {
+  0%, 10% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.88);
+  }
+  20%, 80% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(4px) scale(0.92);
+  }
+}
+
+.santa-pop {
+  animation: santa-pop 3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.santa-wave-arm {
+  transform-box: fill-box;
+  transform-origin: 18% 85%;
+  animation: santa-wave 0.9s ease-in-out infinite;
+}
+
+.santa-bubble {
+  animation: bubble-pop 3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .whatsapp-ring,
+  .hero-slide-active,
+  .snowflake-soft,
+  .bf-sheen,
+  .santa-pop,
+  .santa-wave-arm,
+  .santa-bubble {
+    animation: none;
+  }
+  .snowflake-soft,
+  .bf-sheen,
+  .santa-pop {
+    display: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
