@@ -23,7 +23,7 @@ export const HERO_SLIDES_EN: Record<
   }
 > = {
   'slide-flagship': {
-    kicker: 'Opticians in Cameroon · Since 2003',
+    kicker: 'Optician & Eyewear Stylist · Since 2003',
     title: 'Your vision,',
     accentWord: 'our priority.',
     description:
@@ -57,7 +57,7 @@ export const HERO_SLIDES_EN: Record<
     title: 'Eye exams & fitting',
     accentWord: 'in-house.',
     description:
-      'Comprehensive vision checks conducted in equipped exam booths by our opticians in Cameroon, with precision lens cutting and fitting in our workshops.',
+      'Comprehensive vision checks conducted in equipped exam booths by our optician stylists, with precision lens cutting and fitting in our workshops.',
     primaryCtaLabel: 'Book an eye exam',
     secondaryCtaLabel: 'Our services',
     imageAlt: 'Eye exam inside a Cristalys Optic booth',
@@ -269,7 +269,7 @@ export const SERVICE_TABS_EN: Record<
     title: 'Eye exams & vision checks in private booths',
     subtitle: 'Qualified optometrists · Accurate screening',
     summary:
-      'Our exam booths are equipped with modern optical gear so our opticians in Cameroon can evaluate your visual acuity with care.',
+      'Our exam booths are equipped with modern optical gear so our optician stylists can evaluate your visual acuity with care.',
     points: [
       'Vision testing and screening performed by our opticians in Douala & Yaoundé.',
       'Personalized eye health advice and medical referral whenever needed.',
@@ -281,7 +281,7 @@ export const SERVICE_TABS_EN: Record<
   lunettes: {
     shortLabel: 'Glasses & Lenses',
     title: 'Optical frames, sunglasses & high-precision lenses',
-    subtitle: 'Adults & kids · Opticians in Cameroon',
+    subtitle: 'Adults & kids · Optician & Eyewear Stylist',
     summary:
       'A wide curated range of durable, stylish frames paired with high-performance corrective lenses.',
     points: [

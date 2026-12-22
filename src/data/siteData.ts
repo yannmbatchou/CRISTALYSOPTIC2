@@ -134,7 +134,7 @@ export const CONTACT_INFO = {
 export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'slide-flagship',
-    kicker: 'Opticiens au Cameroun · Depuis 2003',
+    kicker: 'Opticien Visagiste · Depuis 2003',
     title: 'Votre vue,',
     accentWord: 'notre priorité.',
     description:
@@ -187,7 +187,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: 'Contrôle visuel & montage',
     accentWord: 'en atelier.',
     description:
-      'Examens de la vue réalisés en cabine équipée par nos opticiens au Cameroun, avec taillage et montage de haute précision dans nos ateliers.',
+      'Examens de la vue réalisés en cabine équipée par nos opticiens visagistes, avec taillage et montage de haute précision dans nos ateliers.',
     primaryCtaLabel: 'Réserver un bilan visuel',
     primaryCtaHref: '#rendez-vous',
     secondaryCtaLabel: 'Nos services',
@@ -722,7 +722,7 @@ export const SERVICE_TABS: ServiceTab[] = [
     title: 'Examens et bilans visuels en cabine équipée',
     subtitle: 'Opticiens-optométristes diplômés · Dépistage précis',
     summary:
-      'Nos cabines d’examen sont équipées de matériel optique moderne pour évaluer votre acuité visuelle avec rigueur par nos opticiens au Cameroun.',
+      'Nos cabines d’examen sont équipées de matériel optique moderne pour évaluer votre acuité visuelle avec rigueur par nos opticiens visagistes.',
     points: [
       'Contrôle de la vue et dépistage réalisés par nos opticiens à Douala & Yaoundé.',
       'Conseils personnalisés en santé oculaire et orientation médicale si nécessaire.',
@@ -738,7 +738,7 @@ export const SERVICE_TABS: ServiceTab[] = [
     number: '02',
     shortLabel: 'Lunettes & Verres',
     title: 'Montures optiques, solaires & verres haute précision',
-    subtitle: 'Adultes & enfants · Opticiens au Cameroun',
+    subtitle: 'Adultes & enfants · Opticien Visagiste',
     summary:
       'Un large choix de montures sélectionnées pour leur durabilité et leur esthétique, associées à des verres correcteurs de haute technologie.',
     points: [

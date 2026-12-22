@@ -43,37 +43,37 @@ export default defineConfig(() => {
             {
               slug: 'collections',
               label: 'Collections',
-              title: 'Collections Lunettes — Opticien Douala &amp; Yaoundé | Cristalys',
+              title: 'Collections Lunettes — Opticien Visagiste Cameroun | Cristalys',
               description:
-                'Collections hommes, femmes et enfants chez votre opticien au Cameroun. Découvrez notre maison optique et cabinet optique à Douala et Yaoundé.',
+                'Collections hommes, femmes et enfants chez votre opticien visagiste au Cameroun. Maison optique et cabinet optique à Douala et Yaoundé.',
             },
             {
               slug: 'catalogue',
               label: 'Catalogue',
               title: 'Catalogue Lunettes — Maison Optique Cameroun | Cristalys',
               description:
-                'Explorez tout le catalogue de montures de notre maison optique à Douala et Yaoundé. Votre opticien et cabinet optique au Cameroun depuis 2003.',
+                'Explorez tout le catalogue de montures de notre maison optique à Douala et Yaoundé. Votre opticien visagiste et cabinet optique au Cameroun depuis 2003.',
             },
             {
               slug: 'services',
               label: 'Services',
               title: 'Services &amp; Examen — Cabinet Optique Cameroun | Cristalys',
               description:
-                'Examen de vue, atelier de montage et lentilles : votre cabinet optique au Cameroun, à Douala et à Yaoundé. Opticien de référence depuis 2003.',
+                'Examen de vue, atelier de montage et lentilles : votre cabinet optique et opticien visagiste au Cameroun, à Douala et à Yaoundé depuis 2003.',
             },
             {
               slug: 'assurances',
               label: 'Assurances',
               title: 'Assurances Optiques — Douala &amp; Yaoundé | Cristalys Optic',
               description:
-                'Prise en charge assurances et mutuelles chez votre opticien au Cameroun. Devis normalisés dans notre maison et cabinet optique à Douala et Yaoundé.',
+                'Prise en charge assurances et mutuelles chez votre opticien visagiste au Cameroun. Devis normalisés dans notre maison et cabinet optique à Douala et Yaoundé.',
             },
             {
               slug: 'agences',
               label: 'Agences',
               title: 'Agences Optiques Douala &amp; Yaoundé | Cristalys Optic',
               description:
-                'Nos 4 agences optiques : opticien, maison optique et cabinet optique à Douala (Bonapriso, Bonamoussadi, Bonanjo) et Yaoundé (Bastos).',
+                'Nos 4 agences optiques : opticien visagiste, maison optique et cabinet optique à Douala (Bonapriso, Bonamoussadi, Bonanjo) et Yaoundé (Bastos).',
             },
           ];
 

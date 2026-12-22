@@ -33,18 +33,18 @@ export const SEO_PAGES: Record<PageRoute, SeoPageConfig> = {
     path: '/',
     labelFr: 'Accueil',
     labelEn: 'Home',
-    titleFr: 'Cristalys Optic — Opticien au Cameroun, Douala & Yaoundé',
-    titleEn: 'Cristalys Optic — Optician in Cameroon, Douala & Yaoundé',
+    titleFr: 'Cristalys Optic — Opticien Visagiste Cameroun, Douala & Yaoundé',
+    titleEn: 'Cristalys Optic — Optician & Eyewear Stylist Cameroon',
     descriptionFr:
-      'Cristalys Optic : opticien, maison optique et cabinet optique au Cameroun (Douala & Yaoundé). Examen de vue, lunettes, assurances et RDV WhatsApp.',
+      'Cristalys Optic : opticien visagiste, maison optique et cabinet optique au Cameroun (Douala & Yaoundé). Examen de vue, lunettes, assurances et RDV WhatsApp.',
     descriptionEn:
-      'Cristalys Optic: trusted optical house & clinic in Cameroon (Douala & Yaoundé). Eye exams, frames, insurance support and WhatsApp booking.',
-    kickerFr: 'Opticien au Cameroun · Depuis 2003',
-    kickerEn: 'Optician in Cameroon · Since 2003',
-    h1Fr: 'Cristalys Optic — Opticien au Cameroun, Douala & Yaoundé',
-    h1En: 'Cristalys Optic — Optician in Cameroon, Douala & Yaoundé',
+      'Cristalys Optic: trusted optician stylist, optical house & clinic in Cameroon (Douala & Yaoundé). Eye exams, frames, insurance support and WhatsApp booking.',
+    kickerFr: 'Opticien Visagiste au Cameroun · Depuis 2003',
+    kickerEn: 'Optician & Eyewear Stylist · Since 2003',
+    h1Fr: 'Cristalys Optic — Opticien Visagiste au Cameroun, Douala & Yaoundé',
+    h1En: 'Cristalys Optic — Optician & Eyewear Stylist in Cameroon',
     leadFr:
-      'Votre vue, notre priorité : votre maison optique et cabinet optique au Cameroun dans 4 agences à Douala et Yaoundé.',
+      'Votre vue, notre priorité : votre opticien visagiste, maison optique et cabinet optique au Cameroun dans 4 agences à Douala et Yaoundé.',
     leadEn:
       'Your vision, our priority: your trusted optical house and clinic across 4 agencies in Douala and Yaoundé.',
     seoParagraphsFr: [],
@@ -56,22 +56,22 @@ export const SEO_PAGES: Record<PageRoute, SeoPageConfig> = {
     path: '/collections',
     labelFr: 'Collections',
     labelEn: 'Collections',
-    titleFr: 'Collections Lunettes — Opticien Douala & Yaoundé | Cristalys',
-    titleEn: 'Eyewear Collections — Optician Douala & Yaoundé | Cristalys',
+    titleFr: 'Collections Lunettes — Opticien Visagiste Cameroun | Cristalys',
+    titleEn: 'Eyewear Collections — Optician & Stylist Douala & Yaoundé',
     descriptionFr:
-      'Collections hommes, femmes et enfants chez votre opticien au Cameroun. Découvrez notre maison optique et cabinet optique à Douala et Yaoundé.',
+      'Collections hommes, femmes et enfants chez votre opticien visagiste au Cameroun. Maison optique et cabinet optique à Douala et Yaoundé.',
     descriptionEn:
-      'Men, women and kids eyewear collections at your optician in Cameroon. Discover our optical house and clinic in Douala and Yaoundé.',
-    kickerFr: 'Maison optique au Cameroun · Hommes, Femmes & Enfants',
-    kickerEn: 'Optical House in Cameroon · Men, Women & Kids',
-    h1Fr: 'Nos collections de lunettes chez votre opticien au Cameroun',
-    h1En: 'Eyewear collections at your optician in Cameroon',
+      'Men, women and kids eyewear collections at your optician stylist in Cameroon. Discover our optical house and clinic in Douala and Yaoundé.',
+    kickerFr: 'Opticien visagiste & Maison optique · Hommes, Femmes & Enfants',
+    kickerEn: 'Optician Stylist & Optical House · Men, Women & Kids',
+    h1Fr: 'Nos collections de lunettes chez votre opticien visagiste au Cameroun',
+    h1En: 'Eyewear collections at your optician stylist in Cameroon',
     leadFr:
-      'Votre maison optique à Douala et maison optique à Yaoundé sélectionne des gammes Hommes, Femmes et Enfants pensées pour le style, la résistance et le confort visuel.',
+      'Votre opticien visagiste, maison optique à Douala et maison optique à Yaoundé sélectionne des gammes Hommes, Femmes et Enfants pensées pour le style, la résistance et le confort visuel.',
     leadEn:
       'Our optical house in Douala and Yaoundé curates Men, Women and Kids collections designed for style, durability and visual comfort.',
     seoParagraphsFr: [
-      'En tant qu’opticien au Cameroun depuis 2003, Cristalys Optic réunit des montures optiques et solaires adaptées à chaque morphologie et à chaque correction. Que vous recherchiez un opticien à Douala (Bonapriso, Bonamoussadi, Bonanjo) ou un opticien à Yaoundé (Bastos), nos visagistes vous conseillent en boutique du lundi au samedi.',
+      'En tant qu’opticien visagiste au Cameroun depuis 2003, Cristalys Optic réunit des montures optiques et solaires adaptées à chaque morphologie et à chaque correction. Que vous recherchiez un opticien visagiste à Douala (Bonapriso, Bonamoussadi, Bonanjo) ou un opticien visagiste à Yaoundé (Bastos), nos équipes vous conseillent en boutique du lundi au samedi.',
       'Chaque collection proposée par notre cabinet optique au Cameroun est compatible avec des verres certifiés (progressifs, anti-lumière bleue, photochromiques). Profitez du savoir-faire d’un cabinet optique à Douala et d’un cabinet optique à Yaoundé pour associer élégance et santé visuelle.',
     ],
     seoParagraphsEn: [
@@ -96,19 +96,19 @@ export const SEO_PAGES: Record<PageRoute, SeoPageConfig> = {
     titleFr: 'Catalogue Lunettes — Maison Optique Cameroun | Cristalys',
     titleEn: 'Frame Catalog — Optical House Cameroon | Cristalys',
     descriptionFr:
-      'Explorez tout le catalogue de montures de notre maison optique à Douala et Yaoundé. Votre opticien et cabinet optique au Cameroun depuis 2003.',
+      'Explorez tout le catalogue de montures de notre maison optique à Douala et Yaoundé. Votre opticien visagiste et cabinet optique au Cameroun depuis 2003.',
     descriptionEn:
       'Browse the full eyewear catalog from our optical house in Douala and Yaoundé. Your optician and eye clinic in Cameroon since 2003.',
-    kickerFr: 'Catalogue complet · Opticien à Douala & Yaoundé',
-    kickerEn: 'Full Catalog · Optician in Douala & Yaoundé',
+    kickerFr: 'Catalogue complet · Opticien visagiste à Douala & Yaoundé',
+    kickerEn: 'Full Catalog · Optician Stylist in Douala & Yaoundé',
     h1Fr: 'Catalogue de montures — Maison optique à Douala & Yaoundé',
     h1En: 'Frame Catalog — Optical house in Douala & Yaoundé',
     leadFr:
-      'Filtrez les modèles optiques et solaires disponibles dans votre maison optique au Cameroun et réservez un essayage dans le cabinet optique de votre choix.',
+      'Filtrez les modèles optiques et solaires disponibles dans votre maison optique au Cameroun et réservez un essayage avec votre opticien visagiste.',
     leadEn:
       'Filter optical and sun frames available across our optical house in Cameroon and book an in-store fitting at any agency.',
     seoParagraphsFr: [
-      'Notre catalogue réunit les collections phares de votre opticien au Cameroun : montures carrées, rondes, papillon, aviateur, doubles ponts dorés et gammes enfants résistantes. Tous les modèles sont disponibles à l’essayage chez votre opticien à Douala et votre opticien à Yaoundé.',
+      'Notre catalogue réunit les collections phares de votre opticien visagiste au Cameroun : montures carrées, rondes, papillon, aviateur, doubles ponts dorés et gammes enfants résistantes. Tous les modèles sont disponibles à l’essayage chez votre opticien à Douala et votre opticien à Yaoundé.',
       'Besoin d’un devis rapide ou d’une vérification de stock ? Contactez directement notre maison optique à Douala, notre maison optique à Yaoundé, ou notre cabinet optique au Cameroun sur WhatsApp au +237 6 77 69 23 73 ou +237 6 59 08 52 75.',
     ],
     seoParagraphsEn: [
@@ -133,7 +133,7 @@ export const SEO_PAGES: Record<PageRoute, SeoPageConfig> = {
     titleFr: 'Services & Examen — Cabinet Optique Cameroun | Cristalys',
     titleEn: 'Services & Eye Exams — Optical Clinic Cameroon | Cristalys',
     descriptionFr:
-      'Examen de vue, atelier de montage et lentilles : votre cabinet optique au Cameroun, à Douala et à Yaoundé. Opticien de référence depuis 2003.',
+      'Examen de vue, atelier de montage et lentilles : votre cabinet optique et opticien visagiste au Cameroun, à Douala et à Yaoundé depuis 2003.',
     descriptionEn:
       'Eye exams, lens workshop and contact lenses at your optical clinic in Cameroon, Douala and Yaoundé. Trusted optician since 2003.',
     kickerFr: 'Cabinet optique au Cameroun · Hautes technologies de diagnostic',
@@ -145,7 +145,7 @@ export const SEO_PAGES: Record<PageRoute, SeoPageConfig> = {
     leadEn:
       'Equipped exam suites provide thorough vision checks and precision fitting at our optical clinic in Douala and Yaoundé.',
     seoParagraphsFr: [
-      'Cristalys Optic va au-delà de la simple vente de lunettes : c’est un véritable cabinet optique au Cameroun doté d’appareils modernes de diagnostic visuel. Votre opticien à Douala comme votre opticien à Yaoundé réalisent votre bilan visuel, l’adaptation de lentilles de contact et l’ajustage minute de vos montures.',
+      'Cristalys Optic va au-delà de la simple vente de lunettes : c’est un véritable cabinet optique et opticien visagiste au Cameroun doté d’appareils modernes de diagnostic visuel. Votre opticien à Douala comme votre opticien à Yaoundé réalisent votre bilan visuel, l’adaptation de lentilles de contact et l’ajustage minute de vos montures.',
       'Reconnue comme une maison optique au Cameroun de confiance, notre équipe assure également le taillage et le montage sur mesure dans nos ateliers internes — pour une prise en charge complète dans notre maison optique à Douala et notre maison optique à Yaoundé.',
     ],
     seoParagraphsEn: [
@@ -207,20 +207,20 @@ export const SEO_PAGES: Record<PageRoute, SeoPageConfig> = {
     titleFr: 'Agences Optiques Douala & Yaoundé | Cristalys Optic',
     titleEn: 'Optical Agencies Douala & Yaoundé | Cristalys Optic',
     descriptionFr:
-      'Nos 4 agences optiques : opticien, maison optique et cabinet optique à Douala (Bonapriso, Bonamoussadi, Bonanjo) et Yaoundé (Bastos).',
+      'Nos 4 agences optiques : opticien visagiste, maison optique et cabinet optique à Douala (Bonapriso, Bonamoussadi, Bonanjo) et Yaoundé (Bastos).',
     descriptionEn:
-      'Our 4 optical agencies: optician, optical house and clinic in Douala (Bonapriso, Bonamoussadi, Bonanjo) and Yaoundé (Bastos).',
-    kickerFr: '04 agences optiques · Lundi au samedi (fermé le dimanche)',
+      'Our 4 optical agencies: optician stylist, optical house and clinic in Douala (Bonapriso, Bonamoussadi, Bonanjo) and Yaoundé (Bastos).',
+    kickerFr: '04 agences optiques · Opticien visagiste · Lundi au samedi',
     kickerEn: '04 optical agencies · Monday to Saturday (closed Sundays)',
-    h1Fr: 'Nos 04 agences : opticien à Douala, opticien à Yaoundé & Cameroun',
-    h1En: 'Our 04 agencies: optician in Douala, Yaoundé & Cameroon',
+    h1Fr: 'Nos 04 agences : opticien visagiste à Douala, Yaoundé & Cameroun',
+    h1En: 'Our 04 agencies: optician stylist in Douala, Yaoundé & Cameroon',
     leadFr:
-      'Localisez en un clic votre maison optique à Douala, votre maison optique à Yaoundé et nos cabinets optiques ouverts du lundi au samedi.',
+      'Localisez en un clic votre opticien visagiste, maison optique à Douala, maison optique à Yaoundé et nos cabinets optiques ouverts du lundi au samedi.',
     leadEn:
       'Locate our optical house and clinics in Douala and Yaoundé, open Monday through Saturday.',
     seoParagraphsFr: [
-      'Cristalys Optic vous accueille dans 3 agences d’opticien à Douala : Bonapriso (Rue des Palmiers), Bonamoussadi (à l’intérieur de Carrefour Market) et Bonanjo (40 rue de l’ancien hôtel de ville). Chaque agence est à la fois une maison optique à Douala et un cabinet optique à Douala équipé.',
-      'Dans la capitale politique, notre agence Bastos est votre opticien à Yaoundé, maison optique à Yaoundé et cabinet optique à Yaoundé sur la Nouvelle route Bastos (entre pharmacie des Congrès et Socrat). L’ensemble de nos 4 agences optiques au Cameroun sont ouvertes du lundi au samedi et fermées le dimanche.',
+      'Cristalys Optic vous accueille dans 3 agences d’opticien visagiste à Douala : Bonapriso (Rue des Palmiers), Bonamoussadi (à l’intérieur de Carrefour Market) et Bonanjo (40 rue de l’ancien hôtel de ville). Chaque agence est à la fois une maison optique à Douala et un cabinet optique à Douala équipé.',
+      'Dans la capitale politique, notre agence Bastos est votre opticien visagiste à Yaoundé, maison optique à Yaoundé et cabinet optique à Yaoundé sur la Nouvelle route Bastos (entre pharmacie des Congrès et Socrat). L’ensemble de nos 4 agences optiques au Cameroun sont ouvertes du lundi au samedi et fermées le dimanche.',
     ],
     seoParagraphsEn: [
       'Cristalys Optic welcomes you across 3 agencies in Douala (Bonapriso, Bonamoussadi Carrefour Market and Bonanjo) plus our flagship Bastos agency in Yaoundé.',
