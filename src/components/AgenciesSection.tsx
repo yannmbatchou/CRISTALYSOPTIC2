@@ -3,6 +3,7 @@ import { AGENCIES } from '../data/siteData';
 import { AGENCY_HOURS_EN } from '../data/translations';
 import { useLanguage } from '../context/LanguageContext';
 import { SafeImage } from './SafeImage';
+import { Reveal, type RevealDelay } from './Reveal';
 
 export function AgenciesSection() {
   const { lang } = useLanguage();
@@ -11,7 +12,7 @@ export function AgenciesSection() {
   return (
     <section id="agences" className="bg-[#FAFAFC] ambient-soft border-y border-[#E6E6EC] py-10 lg:py-12">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-6">
+        <Reveal className="text-center max-w-2xl mx-auto mb-6">
           <p className="text-xs font-semibold tracking-[0.16em] text-[#E30613] uppercase mb-1.5">
             {isEn ? 'Our optical agencies & locations' : 'Nos agences optiques & localisation'}
           </p>
@@ -25,14 +26,14 @@ export function AgenciesSection() {
               ? 'Click any storefront to open its exact location in Google Maps.'
               : 'Cliquez sur une façade pour ouvrir sa localisation exacte dans Google Maps.'}
           </p>
-        </div>
+        </Reveal>
 
         {/* All 4 retouched facades on ONE single horizontal line on desktop */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
-          {AGENCIES.map((agency) => (
+          {AGENCIES.map((agency, idx) => (
+            <Reveal key={agency.id} delay={((idx + 1) as RevealDelay)} className="flex">
             <article
-              key={agency.id}
-              className="group glass-card-light rounded-[10px] hover:border-[#E30613] flex flex-col overflow-hidden transition-all duration-200"
+              className="card-editorial group glass-card-light rounded-[10px] hover:border-[#E30613] flex flex-col w-full overflow-hidden"
             >
               {/* Signature Frame Header */}
               <div className="bg-[#0D0D10] text-white px-3 py-1.5 flex items-center justify-between gap-2 border-b-2 border-[#E30613]">
@@ -117,6 +118,7 @@ export function AgenciesSection() {
                 </div>
               </div>
             </article>
+            </Reveal>
           ))}
         </div>
 

@@ -245,21 +245,207 @@
   animation: bubble-pop 3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
+/* =====================================================================
+   Professional, Accessible Editorial Motion System (GPU-only)
+   ===================================================================== */
+:root {
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-crisp: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Scroll reading progress bar (updated smoothly via transform scaleX) */
+.scroll-progress-bar {
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+/* Smooth page/route switch entrance */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.page-transition {
+  animation: page-enter 0.45s var(--ease-editorial) both;
+}
+
+/* Panel fade for tab switches, booking steps & collapsible collection */
+@keyframes panel-reveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.panel-transition {
+  animation: panel-reveal 0.38s var(--ease-editorial) both;
+}
+
+/* Subtle Ken Burns drift on active hero slide image */
+@keyframes hero-kenburns {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+  16% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.hero-slide-active {
+  animation: hero-kenburns 6s var(--ease-crisp) forwards;
+  will-change: transform, opacity;
+}
+
+/* Staggered hero typography reveal on slide switch */
+@keyframes hero-copy-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-copy-stagger > * {
+  opacity: 0;
+  animation: hero-copy-in 0.65s var(--ease-editorial) forwards;
+}
+
+.hero-copy-stagger > *:nth-child(1) { animation-delay: 0.05s; }
+.hero-copy-stagger > *:nth-child(2) { animation-delay: 0.14s; }
+.hero-copy-stagger > *:nth-child(3) { animation-delay: 0.24s; }
+.hero-copy-stagger > *:nth-child(4) { animation-delay: 0.34s; }
+
+/* Auto-advance progress line inside active hero slide dot */
+@keyframes slide-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.hero-dot-progress {
+  transform-origin: left center;
+  animation: slide-progress 6s linear forwards;
+}
+
+.hero-dot-paused {
+  animation-play-state: paused;
+}
+
+/* Scroll-triggered reveal system */
+.reveal {
+  opacity: 0;
+  transition-property: opacity, transform;
+  transition-duration: 0.68s;
+  transition-timing-function: var(--ease-editorial);
+  will-change: opacity, transform;
+}
+
+.reveal-up {
+  transform: translate3d(0, 20px, 0);
+}
+
+.reveal-scale {
+  transform: translate3d(0, 14px, 0) scale(0.975);
+}
+
+.reveal-left {
+  transform: translate3d(-22px, 0, 0);
+}
+
+.reveal-right {
+  transform: translate3d(22px, 0, 0);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.reveal-delay-1 { transition-delay: 60ms; }
+.reveal-delay-2 { transition-delay: 120ms; }
+.reveal-delay-3 { transition-delay: 180ms; }
+.reveal-delay-4 { transition-delay: 240ms; }
+.reveal-delay-5 { transition-delay: 300ms; }
+.reveal-delay-6 { transition-delay: 360ms; }
+
+/* Tactile editorial micro-interactions on cards & primary buttons */
+.card-editorial {
+  transition:
+    transform 0.34s var(--ease-editorial),
+    border-color 0.24s ease,
+    box-shadow 0.34s var(--ease-editorial);
+}
+
+.card-editorial:hover {
+  transform: translate3d(0, -4px, 0);
+  box-shadow: 0 22px 44px -26px rgba(13, 13, 16, 0.3);
+}
+
+.btn-editorial {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.22s var(--ease-editorial),
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    color 0.22s ease,
+    box-shadow 0.24s ease;
+}
+
+.btn-editorial:active {
+  transform: scale(0.98);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-marquee,
   .whatsapp-ring,
   .hero-slide-active,
+  .hero-copy-stagger > *,
+  .hero-dot-progress,
+  .page-transition,
+  .panel-transition,
   .snowflake-soft,
   .bf-sheen,
   .santa-pop,
   .santa-wave-arm,
   .santa-bubble {
-    animation: none;
+    animation: none !important;
   }
+  .hero-copy-stagger > *,
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .card-editorial,
+  .btn-editorial {
+    transition: none !important;
+  }
+  .card-editorial:hover {
+    transform: none !important;
+  }
+  .scroll-progress-track,
   .snowflake-soft,
   .bf-sheen,
   .santa-pop {
-    display: none;
+    display: none !important;
   }
   html {
     scroll-behavior: auto;

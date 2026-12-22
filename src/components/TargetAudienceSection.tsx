@@ -2,6 +2,7 @@ import { ArrowRight } from 'lucide-react';
 import { BRAND_ASSETS, type FrameCategory } from '../data/siteData';
 import { useLanguage } from '../context/LanguageContext';
 import { SafeImage } from './SafeImage';
+import { Reveal, type RevealDelay } from './Reveal';
 
 interface TargetAudienceSectionProps {
   onSelectCategory?: (category: FrameCategory) => void;
@@ -86,7 +87,7 @@ export function TargetAudienceSection({ onSelectCategory }: TargetAudienceSectio
   return (
     <section id="gammes" className="bg-white py-10 lg:py-12 border-b border-[#ECECF1]">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-7">
+        <Reveal className="text-center max-w-2xl mx-auto mb-7">
           <p className="text-xs font-semibold tracking-[0.18em] text-[#E30613] uppercase mb-2.5">
             {isEn ? 'Our Main Ranges' : 'Nos grandes gammes'}
           </p>
@@ -98,15 +99,15 @@ export function TargetAudienceSection({ onSelectCategory }: TargetAudienceSectio
               ? 'Dedicated collections for every gaze, tailored to your lifestyle and prescription across our 4 agencies.'
               : 'Des collections dédiées à chaque regard, adaptées à votre style de vie et à votre correction dans nos 04 agences.'}
           </p>
-        </div>
+        </Reveal>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
-          {AUDIENCE_GAMMES.map((item) => (
+          {AUDIENCE_GAMMES.map((item, idx) => (
+            <Reveal key={item.id} delay={((idx + 1) as RevealDelay)} variant="scale">
             <a
-              key={item.id}
               href="#catalogue"
               onClick={() => onSelectCategory?.(item.targetCategory)}
-              className="group relative aspect-[4/5] overflow-hidden rounded-[10px] bg-[#141418] border border-[#E4E4E9] flex flex-col justify-end shadow-[0_18px_40px_-24px_rgba(13,13,16,0.35)]"
+              className="card-editorial group relative aspect-[4/5] overflow-hidden rounded-[10px] bg-[#141418] border border-[#E4E4E9] flex flex-col justify-end shadow-[0_18px_40px_-24px_rgba(13,13,16,0.35)]"
             >
               <SafeImage
                 src={item.image}
@@ -147,6 +148,7 @@ export function TargetAudienceSection({ onSelectCategory }: TargetAudienceSectio
                 </div>
               </div>
             </a>
+            </Reveal>
           ))}
         </div>
       </div>

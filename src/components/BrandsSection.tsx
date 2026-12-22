@@ -3,6 +3,7 @@ import { BRAND_SHOWCASE, type FrameCategory } from '../data/siteData';
 import { BRAND_SHOWCASE_EN } from '../data/translations';
 import { useLanguage } from '../context/LanguageContext';
 import { BrandLogo } from './BrandLogos';
+import { Reveal } from './Reveal';
 
 interface BrandsSectionProps {
   onSelectBrandFilter?: (query: string, category?: FrameCategory) => void;
@@ -15,7 +16,7 @@ export function BrandsSection({ onSelectBrandFilter }: BrandsSectionProps) {
   return (
     <section id="marques" className="bg-[#F6F6F8] ambient-soft py-7 lg:py-9 border-y border-[#E6E6EC]">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-5">
+        <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-5">
           <div>
             <p className="text-xs font-semibold tracking-[0.16em] text-[#E30613] uppercase mb-1.5">
               {isEn ? 'Our Brands & Lens Partners' : 'Nos marques & partenaires verriers'}
@@ -29,9 +30,9 @@ export function BrandsSection({ onSelectBrandFilter }: BrandsSectionProps) {
               ? 'All eyewear brands and partner labs available across our 4 Cristalys Optic agencies.'
               : "Toutes les maisons d'optique et laboratoires partenaires disponibles dans nos 04 agences Cristalys Optic."}
           </p>
-        </div>
+        </Reveal>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-3">
+        <Reveal delay={1} className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-3">
           {BRAND_SHOWCASE.map((brand) => {
             const en = isEn ? BRAND_SHOWCASE_EN[brand.name] : undefined;
             return (
@@ -46,7 +47,7 @@ export function BrandsSection({ onSelectBrandFilter }: BrandsSectionProps) {
                     document.getElementById('rendez-vous')?.scrollIntoView({ behavior: 'smooth' });
                   }
                 }}
-                className="group text-left glass-card-light rounded-[9px] hover:border-[#E30613] p-3 sm:p-3.5 transition-all duration-200 hover:-translate-y-0.5 flex flex-col justify-between"
+                className="card-editorial group text-left glass-card-light rounded-[9px] hover:border-[#E30613] p-3 sm:p-3.5 flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-[#EFEFF3]">
@@ -65,7 +66,7 @@ export function BrandsSection({ onSelectBrandFilter }: BrandsSectionProps) {
               </button>
             );
           })}
-        </div>
+        </Reveal>
       </div>
     </section>
   );

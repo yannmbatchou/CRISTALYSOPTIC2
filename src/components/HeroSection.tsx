@@ -83,7 +83,7 @@ export function HeroSection() {
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 h-full flex flex-col justify-center">
-          <div className="max-w-2xl">
+          <div key={`copy-${activeSlide.id}`} className="max-w-2xl hero-copy-stagger">
             <p className="text-[11px] sm:text-xs font-semibold tracking-[0.18em] text-[#FF4D57] uppercase mb-3.5">
               {activeSlide.kicker}
             </p>
@@ -100,7 +100,7 @@ export function HeroSection() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
                 href={activeSlide.primaryCtaHref}
-                className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 text-sm font-semibold text-white bg-[#E30613] hover:bg-[#B8040E] rounded-sm transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className="btn-editorial inline-flex items-center justify-center gap-2.5 px-7 py-3.5 text-sm font-semibold text-white bg-[#E30613] hover:bg-[#B8040E] rounded-sm whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 <span>{activeSlide.primaryCtaLabel}</span>
                 <ArrowRight className="w-4 h-4" />
@@ -108,7 +108,7 @@ export function HeroSection() {
 
               <a
                 href={activeSlide.secondaryCtaHref}
-                className="inline-flex items-center gap-1.5 px-6 py-3.5 text-sm font-semibold text-white border border-white/55 hover:border-white hover:bg-white/10 rounded-sm transition-colors whitespace-nowrap shrink-0"
+                className="btn-editorial inline-flex items-center gap-1.5 px-6 py-3.5 text-sm font-semibold text-white border border-white/55 hover:border-white hover:bg-white/10 rounded-sm whitespace-nowrap shrink-0"
               >
                 <span>{activeSlide.secondaryCtaLabel}</span>
               </a>
@@ -123,21 +123,33 @@ export function HeroSection() {
             role="tablist"
             aria-label={isEn ? 'Slides' : 'Diapositives'}
           >
-            {HERO_SLIDES.map((slide, idx) => (
-              <button
-                key={slide.id}
-                type="button"
-                role="tab"
-                aria-selected={idx === currentIndex}
-                aria-label={isEn ? `Show slide ${idx + 1}` : `Afficher la diapositive ${idx + 1}`}
-                onClick={() => setCurrentIndex(idx)}
-                className={`h-1.5 transition-all duration-300 ${
-                  idx === currentIndex
-                    ? 'w-10 bg-[#E30613]'
-                    : 'w-5 bg-white/45 hover:bg-white/80'
-                }`}
-              />
-            ))}
+            {HERO_SLIDES.map((slide, idx) => {
+              const isActive = idx === currentIndex;
+              return (
+                <button
+                  key={slide.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isActive}
+                  aria-label={isEn ? `Show slide ${idx + 1}` : `Afficher la diapositive ${idx + 1}`}
+                  onClick={() => setCurrentIndex(idx)}
+                  className={`relative h-1.5 overflow-hidden transition-all duration-300 ${
+                    isActive
+                      ? 'w-12 bg-white/30'
+                      : 'w-5 bg-white/45 hover:bg-white/80'
+                  }`}
+                >
+                  {isActive && (
+                    <span
+                      key={`bar-${activeSlide.id}`}
+                      className={`hero-dot-progress block h-full w-full bg-[#E30613] ${
+                        paused ? 'hero-dot-paused' : ''
+                      }`}
+                    />
+                  )}
+                </button>
+              );
+            })}
           </div>
 
           <div className="flex items-center gap-2">

@@ -21,6 +21,7 @@ import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { SubtleChristmasOverlay } from './components/SubtleChristmasOverlay';
 import { WavingSanta } from './components/WavingSanta';
+import { ScrollProgressBar } from './components/ScrollProgressBar';
 import { useRouter } from './context/RouterContext';
 import { SEO_PAGES } from './data/seoPages';
 import type { FrameCategory } from './data/siteData';
@@ -65,9 +66,11 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-[#0D0D10] relative">
+      <ScrollProgressBar />
       <SubtleChristmasOverlay />
       <Header />
       <main className="flex-1">
+        <div key={route} className="page-transition">
         {route === '/' && (
           <>
             <HeroSection />
@@ -143,6 +146,7 @@ export default function App() {
             <AppointmentSection selectedModel={selectedModel} />
           </>
         )}
+        </div>
       </main>
       <Footer />
       <WavingSanta triggerKey={santaTrigger} />

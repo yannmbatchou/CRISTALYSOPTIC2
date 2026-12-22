@@ -169,7 +169,7 @@ export function CatalogSection({
         </div>
 
         {isExpanded && (
-          <div id="collection-panel">
+          <div id="collection-panel" className="panel-transition">
             {/* Search & View Toggle */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-6">
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">

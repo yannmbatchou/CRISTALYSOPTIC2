@@ -4,6 +4,7 @@ import { SERVICE_TABS, CONTACT_INFO, buildWhatsAppUrl } from '../data/siteData';
 import { SERVICE_TABS_EN } from '../data/translations';
 import { useLanguage } from '../context/LanguageContext';
 import { SafeImage } from './SafeImage';
+import { Reveal } from './Reveal';
 
 export function ServicesSection() {
   const { lang } = useLanguage();
@@ -15,7 +16,7 @@ export function ServicesSection() {
   return (
     <section id="services" className="bg-white py-10 lg:py-14">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-7">
+        <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-7">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold tracking-[0.14em] text-[#E30613] uppercase mb-3">
               {isEn ? 'Our services & expertise' : 'Nos services & savoir-faire'}
@@ -36,7 +37,7 @@ export function ServicesSection() {
             </span>
             <ArrowRight className="w-4 h-4" />
           </a>
-        </div>
+        </Reveal>
 
         {/* Interactive Service Tabs */}
         <div
@@ -80,15 +81,14 @@ export function ServicesSection() {
         </div>
 
         {/* Active Service Panel */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
+        <div key={activeService.id} className="panel-transition grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
           <div className="lg:col-span-6">
             <div className="h-full rounded-[10px] border border-[#E4E4E9] p-2.5 bg-white">
               <div className="aspect-[16/11] lg:aspect-auto lg:h-full min-h-[300px] w-full rounded-[7px] overflow-hidden bg-[#F2F2F4]">
                 <SafeImage
-                  key={activeService.image}
                   src={activeService.image}
                   alt={activeService.imageAlt}
-                  className="w-full h-full object-cover object-center hero-slide-active"
+                  className="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
                   fallbackTitle={enService?.title || activeService.title}
                 />
               </div>

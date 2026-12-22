@@ -3,6 +3,7 @@ import { BRAND_ASSETS } from '../data/siteData';
 import { SafeImage } from './SafeImage';
 import { MinimalStar } from './SubtleChristmasOverlay';
 import { useLanguage } from '../context/LanguageContext';
+import { Reveal, type RevealDelay } from './Reveal';
 
 const SERVICE_CARDS = [
   {
@@ -120,7 +121,7 @@ export function MockupShowcaseSection() {
 
       {/* NOS SERVICES — 4 discreet glass cards */}
       <section className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-8 lg:pt-12 lg:pb-10">
-        <div className="text-center max-w-xl mx-auto mb-7">
+        <Reveal className="text-center max-w-xl mx-auto mb-7">
           <p className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.16em] text-[#E30613] uppercase mb-2">
             <MinimalStar className="w-2.5 h-2.5 text-[#C8A24A]" />
             <span>{isEn ? 'Cristalys Expertise' : 'Savoir-faire Cristalys'}</span>
@@ -142,19 +143,17 @@ export function MockupShowcaseSection() {
               ? 'Tailored optical solutions crafted for your everyday vision needs.'
               : 'Solutions optiques sur mesure adaptées à vos besoins visuels.'}
           </p>
-        </div>
+        </Reveal>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-start">
-          {SERVICE_CARDS.map((card) => {
+          {SERVICE_CARDS.map((card, idx) => {
             const title = isEn ? card.titleEn : card.titleFr;
             const description = isEn ? card.descEn : card.descFr;
             const alt = isEn ? card.altEn : card.altFr;
             return (
+              <Reveal key={card.titleFr} delay={((idx + 1) as RevealDelay)} className={card.offset ? 'lg:mt-6' : ''}>
               <article
-                key={card.titleFr}
-                className={`glass-card-light rounded-[10px] overflow-hidden transition-all duration-200 hover:-translate-y-1 hover:border-[#E30613]/50 flex flex-col ${
-                  card.offset ? 'lg:mt-6' : ''
-                }`}
+                className="card-editorial glass-card-light rounded-[10px] overflow-hidden hover:border-[#E30613]/50 flex flex-col"
               >
                 <div className="aspect-[4/3] w-full overflow-hidden bg-[#F2F2F5]">
                   <SafeImage
@@ -180,6 +179,7 @@ export function MockupShowcaseSection() {
                   </a>
                 </div>
               </article>
+              </Reveal>
             );
           })}
         </div>
@@ -187,7 +187,7 @@ export function MockupShowcaseSection() {
 
       {/* POURQUOI NOUS CHOISIR — Fully harmonized grid with aligned heights & glass effects */}
       <section className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 pb-10 lg:pb-12">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 pb-4 border-b border-[#E2E2EC]">
+        <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 pb-4 border-b border-[#E2E2EC]">
           <div>
             <p className="text-xs font-semibold tracking-[0.16em] text-[#E30613] uppercase mb-2">
               {isEn ? 'Quality Commitment' : 'Engagement qualité'}
@@ -201,15 +201,15 @@ export function MockupShowcaseSection() {
               ? 'Five concrete pillars guiding the care of our 15,000+ clients in Douala and Yaoundé.'
               : "Cinq piliers concrets qui guident l'accompagnement de nos 15 000+ clients à Douala et Yaoundé."}
           </p>
-        </div>
+        </Reveal>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4 items-stretch">
-          {WHY_PILLARS.map((pillar) => {
+          {WHY_PILLARS.map((pillar, idx) => {
             const Icon = pillar.icon;
             return (
+              <Reveal key={pillar.number} delay={((idx + 1) as RevealDelay)} className="flex">
               <div
-                key={pillar.number}
-                className="group glass-card-light rounded-[10px] p-5 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:border-[#E30613] border-t-2 border-t-[#0D0D10]/15 hover:border-t-[#E30613]"
+                className="card-editorial group glass-card-light rounded-[10px] p-5 flex flex-col justify-between w-full hover:border-[#E30613] border-t-2 border-t-[#0D0D10]/15 hover:border-t-[#E30613]"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
@@ -228,13 +228,15 @@ export function MockupShowcaseSection() {
                   {isEn ? pillar.descEn : pillar.descFr}
                 </p>
               </div>
+              </Reveal>
             );
           })}
 
           {/* Synchronized 6th Card: Primary Crimson PRISE DE RDV Action */}
+          <Reveal delay={6} className="flex">
           <a
             href="#rendez-vous"
-            className="group bg-[#E30613] hover:bg-[#B8040E] text-white rounded-[10px] p-5 flex flex-col items-center justify-center text-center gap-3.5 shadow-[0_18px_36px_-18px_rgba(227,6,19,0.58)] transition-all duration-200 hover:-translate-y-1 border border-[#E30613]"
+            className="card-editorial group bg-[#E30613] hover:bg-[#B8040E] text-white rounded-[10px] p-5 flex flex-col items-center justify-center text-center gap-3.5 shadow-[0_18px_36px_-18px_rgba(227,6,19,0.58)] border border-[#E30613] w-full"
           >
             <span className="w-12 h-12 rounded-full bg-white/15 border border-white/30 flex items-center justify-center transition-transform duration-200 group-hover:scale-105">
               <CalendarCheck className="w-6 h-6 text-white" strokeWidth={1.8} />
@@ -252,6 +254,7 @@ export function MockupShowcaseSection() {
               <ArrowRight className="w-3.5 h-3.5" />
             </span>
           </a>
+          </Reveal>
         </div>
       </section>
 

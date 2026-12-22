@@ -2,6 +2,7 @@ import { BRAND_ASSETS, COMMITMENTS } from '../data/siteData';
 import { COMMITMENTS_EN } from '../data/translations';
 import { useLanguage } from '../context/LanguageContext';
 import { SafeImage } from './SafeImage';
+import { Reveal, type RevealDelay } from './Reveal';
 
 export function AccueilStorySection() {
   const { lang } = useLanguage();
@@ -12,7 +13,7 @@ export function AccueilStorySection() {
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
         {/* Highlighted Reception Space: Red Velvet Chairs & Coffee Table */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
-          <div className="lg:col-span-6 flex flex-col">
+          <Reveal variant="left" className="lg:col-span-6 flex flex-col">
             <figure className="flex-1 flex flex-col bg-white rounded-[10px] border border-[#E6E6EA] p-2.5 overflow-hidden">
               <div className="relative flex-1 min-h-[380px] sm:min-h-[460px] lg:min-h-0 rounded-[7px] overflow-hidden bg-[#16161A]">
                 <SafeImage
@@ -45,9 +46,9 @@ export function AccueilStorySection() {
                 </span>
               </figcaption>
             </figure>
-          </div>
+          </Reveal>
 
-          <div className="lg:col-span-6 flex flex-col justify-center">
+          <Reveal variant="right" delay={1} className="lg:col-span-6 flex flex-col justify-center">
             <p className="text-xs font-semibold tracking-[0.14em] text-[#E30613] uppercase mb-4">
               {isEn ? 'About us' : 'À propos de nous'}
             </p>
@@ -118,7 +119,7 @@ export function AccueilStorySection() {
                 </p>
               </div>
             </div>
-          </div>
+          </Reveal>
         </div>
 
         {/* Mission & 4 Commitments */}
@@ -140,10 +141,10 @@ export function AccueilStorySection() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {COMMITMENTS.map((item) => {
+            {COMMITMENTS.map((item, idx) => {
               const en = isEn ? COMMITMENTS_EN[item.number] : undefined;
               return (
-                <div key={item.number} className="pt-5 border-t border-[#111114]/15">
+                <Reveal key={item.number} delay={((idx + 1) as RevealDelay)} className="pt-5 border-t border-[#111114]/15">
                   <span className="font-display text-2xl font-semibold text-[#E30613] tabular-nums">
                     {item.number}.
                   </span>
@@ -153,7 +154,7 @@ export function AccueilStorySection() {
                   <p className="mt-2.5 text-sm leading-relaxed text-[#4A4A52]">
                     {en ? en.description : item.description}
                   </p>
-                </div>
+                </Reveal>
               );
             })}
           </div>

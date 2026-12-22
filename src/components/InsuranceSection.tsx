@@ -8,6 +8,7 @@ import {
 import { INSURANCE_CATEGORY_EN, INSURANCE_ADVANTAGES_EN } from '../data/translations';
 import { useLanguage } from '../context/LanguageContext';
 import { InsuranceLogo } from './InsuranceLogos';
+import { Reveal } from './Reveal';
 
 export function InsuranceSection() {
   const { lang } = useLanguage();
@@ -30,7 +31,7 @@ export function InsuranceSection() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
         {/* Top split */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-end mb-7">
+        <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-end mb-7">
           <div className="lg:col-span-6">
             <div className="inline-flex items-center gap-2 text-[#FF4D57] mb-3">
               <ShieldCheck className="w-4 h-4" />
@@ -66,10 +67,10 @@ export function InsuranceSection() {
               <ArrowRight className="w-4 h-4" />
             </a>
           </div>
-        </div>
+        </Reveal>
 
         {/* Insurers Grid with Compact Official Partner Logos */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-3 mb-7">
+        <Reveal delay={1} className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-3 mb-7">
           {INSURANCE_PARTNERS.map((insurer) => {
             const displayName =
               isEn && insurer.name === 'Mutuelles & Entreprises'
@@ -81,7 +82,7 @@ export function InsuranceSection() {
             return (
               <div
                 key={insurer.name}
-                className="glass-card-dark hover:bg-white/[0.12] hover:border-[#FF4D57]/60 p-2.5 sm:p-3 rounded-[9px] transition-all duration-200 hover:-translate-y-0.5 flex flex-col items-center text-center gap-2 sm:flex-row sm:items-center sm:text-left sm:gap-2.5"
+                className="card-editorial glass-card-dark hover:bg-white/[0.12] hover:border-[#FF4D57]/60 p-2.5 sm:p-3 rounded-[9px] flex flex-col items-center text-center gap-2 sm:flex-row sm:items-center sm:text-left sm:gap-2.5"
               >
                 <div className="w-16 sm:w-14 h-9 shrink-0 rounded-[6px] bg-white px-1 py-0.5 flex items-center justify-center overflow-hidden shadow-sm">
                   <InsuranceLogo name={insurer.name} className="w-full h-full" />
@@ -97,7 +98,7 @@ export function InsuranceSection() {
               </div>
             );
           })}
-        </div>
+        </Reveal>
 
         {/* 3-Step Workflow Strip */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 pt-6 border-t border-white/15">

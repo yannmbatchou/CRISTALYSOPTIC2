@@ -274,7 +274,7 @@ export function AppointmentSection({ selectedModel = '' }: AppointmentSectionPro
             </div>
 
             {/* Step Content */}
-            <div className="p-6 sm:p-8 flex-1">
+            <div key={step} className="panel-transition p-6 sm:p-8 flex-1">
               {/* STEP 0: Agency Selector */}
               {step === 0 && (
                 <div>
