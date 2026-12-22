@@ -135,69 +135,6 @@ export function AgenciesSection() {
             {isEn ? 'Choose my agency' : 'Choisir mon agence'}
           </a>
         </div>
-
-        {/* Local Presence & SEO Editorial Strip */}
-        <div className="mt-5 grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs leading-relaxed text-[#4A4A52]">
-          <div className="glass-card-light rounded-[9px] p-4">
-            <h3 className="font-display text-lg font-bold text-[#0D0D10] mb-1">
-              {isEn ? 'Cameroon' : 'Cameroun'}
-            </h3>
-            <p>
-              {isEn ? (
-                <>
-                  Since 2003, Cristalys Optic has been your trusted{' '}
-                  <strong>optician in Cameroon</strong>, optical house and eye clinic for vision
-                  exams, certified lenses and insurance care.
-                </>
-              ) : (
-                <>
-                  Depuis 2003, Cristalys Optic s’impose comme votre{' '}
-                  <strong>opticien au Cameroun</strong>,{' '}
-                  <strong>maison optique au Cameroun</strong> et{' '}
-                  <strong>cabinet optique au Cameroun</strong> de référence.
-                </>
-              )}
-            </p>
-          </div>
-
-          <div className="glass-card-light rounded-[9px] p-4">
-            <h3 className="font-display text-lg font-bold text-[#0D0D10] mb-1">Douala</h3>
-            <p>
-              {isEn ? (
-                <>
-                  Visit our <strong>optician in Douala</strong> across Bonapriso, Bonamoussadi
-                  (Carrefour Market) and Bonanjo — open Monday to Saturday.
-                </>
-              ) : (
-                <>
-                  Retrouvez votre <strong>opticien à Douala</strong>,{' '}
-                  <strong>maison optique à Douala</strong> et{' '}
-                  <strong>cabinet optique à Douala</strong> à Bonapriso, Bonamoussadi et Bonanjo
-                  (lundi–samedi).
-                </>
-              )}
-            </p>
-          </div>
-
-          <div className="glass-card-light rounded-[9px] p-4">
-            <h3 className="font-display text-lg font-bold text-[#0D0D10] mb-1">Yaoundé</h3>
-            <p>
-              {isEn ? (
-                <>
-                  Our <strong>optician in Yaoundé</strong> on Nouvelle Route Bastos welcomes you for
-                  eye exams, eyewear fittings and fast WhatsApp appointments.
-                </>
-              ) : (
-                <>
-                  Consultez votre <strong>opticien à Yaoundé</strong>,{' '}
-                  <strong>maison optique à Yaoundé</strong> et{' '}
-                  <strong>cabinet optique à Yaoundé</strong> sur la Nouvelle route Bastos
-                  (lundi–samedi).
-                </>
-              )}
-            </p>
-          </div>
-        </div>
       </div>
     </section>
   );
