@@ -194,7 +194,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     secondaryCtaHref: '#services',
     image: BRAND_ASSETS.eyeExam,
     imageAlt: 'Examen de vue en cabine équipée chez Cristalys Optic',
-    objectPosition: 'object-center',
+    objectPosition: 'object-[12%_25%] lg:object-center',
   },
 ];
 
