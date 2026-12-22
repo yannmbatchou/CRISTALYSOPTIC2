@@ -60,8 +60,10 @@ export interface HeroSlide {
   secondaryCtaLabel: string;
   secondaryCtaHref: string;
   image: string;
+  desktopImage?: string;
   imageAlt: string;
   objectPosition?: string;
+  desktopObjectPosition?: string;
 }
 
 export interface ServiceTab {
@@ -142,8 +144,10 @@ export const HERO_SLIDES: HeroSlide[] = [
     secondaryCtaLabel: 'Trouver ma monture',
     secondaryCtaHref: '#quiz-montures',
     image: BRAND_ASSETS.heroPortrait,
+    desktopImage: '/assets/hero/slide1-desktop.jpg',
     imageAlt: 'Portrait signature devant la boutique Cristalys Optic',
-    objectPosition: 'object-top',
+    objectPosition: 'object-[50%_20%]',
+    desktopObjectPosition: 'lg:object-[center_18%]',
   },
   {
     id: 'slide-accueil',
@@ -172,8 +176,10 @@ export const HERO_SLIDES: HeroSlide[] = [
     secondaryCtaLabel: 'Faire le test visagisme',
     secondaryCtaHref: '#quiz-montures',
     image: BRAND_ASSETS.goldTortoise,
+    desktopImage: '/assets/hero/slide3-desktop.jpg',
     imageAlt: 'Portrait éditorial portant une monture écaille et branches dorées Cristalys Optic',
-    objectPosition: 'object-top',
+    objectPosition: 'object-[50%_25%]',
+    desktopObjectPosition: 'lg:object-[center_20%]',
   },
   {
     id: 'slide-examen',

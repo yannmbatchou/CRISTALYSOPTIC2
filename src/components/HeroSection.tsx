@@ -41,22 +41,45 @@ export function HeroSection() {
     <section id="accueil" className="bg-white">
       {/* Full-bleed Editorial Carousel */}
       <div
-        className="relative w-full h-[540px] sm:h-[600px] lg:h-[650px] bg-[#0D0D10] overflow-hidden"
+        className="relative w-full h-[540px] sm:h-[600px] lg:h-[660px] bg-[#0D0D10] overflow-hidden"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
       >
         <div key={activeSlide.id} className="hero-slide-active absolute inset-0">
-          <SafeImage
-            src={activeSlide.image}
-            alt={activeSlide.imageAlt}
-            className={`w-full h-full object-cover ${
-              activeSlide.objectPosition || 'object-center'
-            }`}
-            loading="eager"
-            fallbackTitle="Cristalys Optic"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0D0D10]/88 via-[#0D0D10]/50 to-[#0D0D10]/15" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0D0D10]/70 via-transparent to-[#0D0D10]/20" />
+          {activeSlide.desktopImage ? (
+            <>
+              <SafeImage
+                src={activeSlide.image}
+                alt={activeSlide.imageAlt}
+                className={`lg:hidden w-full h-full object-cover ${
+                  activeSlide.objectPosition || 'object-center'
+                }`}
+                loading="eager"
+                fallbackTitle="Cristalys Optic"
+              />
+              <SafeImage
+                src={activeSlide.desktopImage}
+                alt={activeSlide.imageAlt}
+                className={`hidden lg:block w-full h-full object-cover ${
+                  activeSlide.desktopObjectPosition || 'lg:object-center'
+                }`}
+                loading="eager"
+                fallbackTitle="Cristalys Optic"
+              />
+            </>
+          ) : (
+            <SafeImage
+              src={activeSlide.image}
+              alt={activeSlide.imageAlt}
+              className={`w-full h-full object-cover ${
+                activeSlide.objectPosition || 'object-center'
+              }`}
+              loading="eager"
+              fallbackTitle="Cristalys Optic"
+            />
+          )}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0D0D10]/85 via-[#0D0D10]/45 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0D0D10]/65 via-transparent to-[#0D0D10]/15" />
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 h-full flex flex-col justify-center">
